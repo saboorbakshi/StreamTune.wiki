@@ -35,10 +35,8 @@
 
 
 ## Create Playlist Screen
-
-* Input a playlist name.
 ![createPlaylist](https://github.com/saboorbakshi/StreamTune/assets/90419652/ed65e38e-5bc5-4d03-9dbb-c56771a36123)
-
+* Input a playlist name.
 * Follow toasts to correct any issues with a repeated playlist name.
 
 
